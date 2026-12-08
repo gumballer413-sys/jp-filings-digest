@@ -759,6 +759,29 @@
   "needs_review": false
  },
  {
+  "doc_id": "S100ZLEN",
+  "doc_type": "350",
+  "type_label": "Large shareholding report (5% rule)",
+  "priority": 3,
+  "no_english": true,
+  "submitted": "2026-12-08 11:52",
+  "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZLEN.pdf",
+  "company": "abc Co., Ltd.",
+  "securities_code": "8783",
+  "filer": "Long Corridor Asset Management Limited",
+  "event": "large_shareholding",
+  "headline": "Long Corridor Asset Management reports 18.02% stake in abc Co., Ltd. after 2026-12-02 transactions.",
+  "key_facts": [
+   "Holding ratio 18.02%, down from 26.40% in the previous report",
+   "Total holdings 11,080,000: 3,000,000 shares plus 8,080,000 share acquisition rights",
+   "Shares issued and outstanding: 53,402,354",
+   "On 2026-12-02, 7,000,000 share acquisition rights (11.39%) transferred outside the market at 50 yen per right",
+   "Borrowed funds total 123,449,000 yen; 300,000 shares held under stock lending"
+  ],
+  "stated_purpose": "Pure investment (the filer holds investment authority under discretionary investment management agreements)",
+  "needs_review": false
+ },
+ {
   "doc_id": "S100ZM0W",
   "doc_type": "360",
   "type_label": "Change report (5% rule)",
@@ -1009,6 +1032,29 @@
    "Cover lists report obligation date 2026-07-15 and filing date 2026-11-12; amendment No.1 to a prior filing"
   ],
   "stated_purpose": "Asset management company owned by officers and employees of the issuer; held long-term as a stable shareholder.",
+  "needs_review": false
+ },
+ {
+  "doc_id": "S100ZKYD",
+  "doc_type": "360",
+  "type_label": "Change report (5% rule)",
+  "priority": 3,
+  "no_english": true,
+  "submitted": "2026-12-08 14:51",
+  "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZKYD.pdf",
+  "company": "Aruinko Co., Ltd.",
+  "securities_code": "5933",
+  "filer": "ALMATE (with joint holder Keisaku Inoue)",
+  "event": "large_shareholding",
+  "headline": "ALMATE and Keisaku Inoue report a 19.09% stake in Aruinko as of 2026-05-01.",
+  "key_facts": [
+   "Total holding of 4,016,300 shares, a 19.09% holding ratio, against 21,039,326 shares in issue",
+   "ALMATE holds 3,441,700 shares (16.36%), unchanged from the prior report's 16.36%",
+   "Keisaku Inoue, a joint holder added in this report, holds 574,600 shares (2.73%), up from 0.00%",
+   "Total acquisition funds of 1,443,351,000 yen, including 1,225,320,000 yen in borrowings",
+   "Amended change report (correction filed 2026-12-08), originally submitted 2026-10-21 for an obligation date of 2026-05-01"
+  ],
+  "stated_purpose": "Held as a stable shareholder of the issuer (for ALMATE). Keisaku Inoue's stated purpose is pure investment (founding family).",
   "needs_review": false
  },
  {
@@ -1354,6 +1400,29 @@
    "Filing lists market and off-market acquisitions and disposals from 2026-10-05 to 2026-12-01, including exercises of share acquisition rights"
   ],
   "stated_purpose": "Pure investment",
+  "needs_review": false
+ },
+ {
+  "doc_id": "S100ZME8",
+  "doc_type": "350",
+  "type_label": "Large shareholding report (5% rule)",
+  "priority": 3,
+  "no_english": true,
+  "submitted": "2026-12-08 16:00",
+  "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZME8.pdf",
+  "company": "Global One Real Estate Investment Corp",
+  "securities_code": "8958",
+  "filer": "City Index Eleven Co., Ltd.",
+  "event": "large_shareholding",
+  "headline": "City Index Eleven reports 5.12% holding in Global One Real Estate Investment Corp as of 2026-12-01.",
+  "key_facts": [
+   "Joint holders total 4; combined holding is 56,075 units, 5.12% of 1,094,537 issued units.",
+   "Reporting obligation date 2026-12-01; filing submitted 2026-12-08 to the Kanto Finance Bureau.",
+   "City Index Fifth holds 6,880 units (0.63%); Rebuild holds 40,701 units (3.72%); M Investments holds 8,493 units (0.78%).",
+   "The filer itself holds 1 unit (0.00%), and borrowed funds total 766,633,000 yen and 859,235,000 yen for two joint holders.",
+   "The filing reports no acquisitions or disposals of units in the last 60 days for the filer itself, and records 'not applicable' for material proposal acts."
+  ],
+  "stated_purpose": "Possible acquisition of additional units exceeding 5% holding within 3 months, through market transactions, with timing, price and quantity not decided; possible acquisition or sale depending on the unit price trend. Purpose also includes advice and proposals on capital policy and corporate governance, including changes to capital policy (dividend increases, self-unit acquisition, capital increases), asset transfers, asset acquisitions and mergers (industry consolidation), and delisting of units (including MBO). The filer states it makes proposals through dialogue with the issuer to enhance unitholder value.",
   "needs_review": false
  },
  {
