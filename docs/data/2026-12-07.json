@@ -736,6 +736,29 @@
   "needs_review": false
  },
  {
+  "doc_id": "S100ZLEZ",
+  "doc_type": "350",
+  "type_label": "Large shareholding report (5% rule)",
+  "priority": 3,
+  "no_english": true,
+  "submitted": "2026-12-07 10:14",
+  "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZLEZ.pdf",
+  "company": "Santen Seiyaku Kabushiki Kaisha",
+  "securities_code": "8306",
+  "filer": "Mitsubishi UFJ Financial Group Inc.",
+  "event": "large_shareholding",
+  "headline": "MUFG group's joint holding in Santen Seiyaku falls to 2.62% from 5.37%.",
+  "key_facts": [
+   "Change report No.26 under Article 27-26(2), obligation date 2026-11-30, submitted 2026-12-07",
+   "Joint holding total of 8,432,900 shares, 2.62%, versus 5.37% in the previous report",
+   "Change reason stated as decrease of joint holders; total issued shares 322,314,154",
+   "Mitsubishi UFJ Trust and Banking Corporation (romanized: Mitsubishi UFJ Shintaku Ginko) holds 5,591,800 shares (1.73%), previously 2.70%",
+   "Mitsubishi UFJ Asset Management holds 2,841,100 shares (0.88%); Mitsubishi UFJ Bank holds 0 shares (0.0000%)"
+  ],
+  "stated_purpose": "Pure investment (純投資) for Mitsubishi UFJ Trust and Banking Corporation; pure investment under a discretionary investment contract for First Sentier Investors RQI Pty Ltd",
+  "needs_review": false
+ },
+ {
   "doc_id": "S100ZLF1",
   "doc_type": "350",
   "type_label": "Large shareholding report (5% rule)",
@@ -779,6 +802,29 @@
    "Stock lending agreement with JPMorgan Chase & Co. covers 1,211,818 shares (changed)"
   ],
   "stated_purpose": "Pure investment for overseas investment trusts managed for customers (顧客である日本国外の投資信託のための純投資)",
+  "needs_review": false
+ },
+ {
+  "doc_id": "S100ZLF3",
+  "doc_type": "350",
+  "type_label": "Large shareholding report (5% rule)",
+  "priority": 3,
+  "no_english": true,
+  "submitted": "2026-12-07 10:25",
+  "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZLF3.pdf",
+  "company": "Oonamba Co., Ltd.",
+  "securities_code": "8306",
+  "filer": "Mitsubishi UFJ Financial Group Inc.",
+  "event": "large_shareholding",
+  "headline": "Mitsubishi UFJ Financial Group and joint holder report 5.11% stake in Oonamba.",
+  "key_facts": [
+   "Total holding of 563,700 shares, 5.11% of 11,024,651 issued shares",
+   "Mitsubishi UFJ Bank, Ltd. holds 517,700 shares (4.70%)",
+   "Mitsubishi UFJ Trust Bank Co., Ltd. holds 46,000 shares (0.42%)",
+   "Reporting obligation arose on 2026-11-30; filed 2026-12-07",
+   "Listed on the Tokyo Stock Exchange; no joint holder arrangements stated"
+  ],
+  "stated_purpose": "Policy investment",
   "needs_review": false
  },
  {
@@ -894,6 +940,29 @@
    "Issued shares and investment units total 7,192,809"
   ],
   "stated_purpose": "Mitsubishi UFJ Shintaku Ginko Kabushiki Kaisha: policy investment / pure investment; Mitsubishi UFJ Asset Management Kabushiki Kaisha: pure investment",
+  "needs_review": false
+ },
+ {
+  "doc_id": "S100ZLFA",
+  "doc_type": "350",
+  "type_label": "Large shareholding report (5% rule)",
+  "priority": 3,
+  "no_english": true,
+  "submitted": "2026-12-07 10:38",
+  "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZLFA.pdf",
+  "company": "Hankyu Hanshin REIT Investment Corporation",
+  "securities_code": "8306",
+  "filer": "Mitsubishi UFJ Financial Group Inc.",
+  "event": "large_shareholding",
+  "headline": "Mitsubishi UFJ Financial Group reports 5.05% holding in Hankyu Hanshin REIT Investment Corporation.",
+  "key_facts": [
+   "Total holding of 35,111 shares, 5.05% of 695,200 issued shares, as of 2026-11-30",
+   "Reporting obligation date 2026-11-30; filed 2026-12-07 by 3 joint holders",
+   "Mitsubishi UFJ Asset Management Co., Ltd.: 22,263 shares (3.20%)",
+   "Mitsubishi UFJ Trust and Banking Corporation: 6,558 shares (0.94%)",
+   "Mitsubishi UFJ Morgan Stanley Securities Co., Ltd.: 6,290 shares (0.90%)"
+  ],
+  "stated_purpose": "Mitsubishi UFJ Trust and Banking Corporation: pure investment (純投資). Mitsubishi UFJ Morgan Stanley Securities Co., Ltd.: held as trading securities (商品有価証券等として保有するもの). Mitsubishi UFJ Asset Management Co., Ltd.: Not stated.",
   "needs_review": false
  },
  {
