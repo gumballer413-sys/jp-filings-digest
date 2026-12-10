@@ -598,6 +598,29 @@
   "needs_review": false
  },
  {
+  "doc_id": "S100ZKQO",
+  "doc_type": "350",
+  "type_label": "Large shareholding report (5% rule)",
+  "priority": 3,
+  "no_english": true,
+  "submitted": "2026-12-09 13:36",
+  "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZKQO.pdf",
+  "company": "Kabushiki Kaisha Dentsu Soken",
+  "securities_code": "4324",
+  "filer": "DENTSU GROUP INC.",
+  "event": "large_shareholding",
+  "headline": "Dentsu Group and G.K.VIC report combined 92.83% holding in Dentsu Soken after tender offer.",
+  "key_facts": [
+   "DENTSU GROUP INC. holds 120,779,736 shares, 61.76%; the holding ratio in the previous report was also 61.76%.",
+   "G.K.VIC holds 60,742,387 shares, 31.06%, acquired on 2026-12-02 at 2,880 yen per share in a tender offer outside the market.",
+   "Combined holding is 181,522,123 shares, 92.83%, against 195,547,440 issued shares.",
+   "Reporting obligation date is 2026-12-02; the filing date is 2026-12-09, and the tender offer settlement start date is scheduled for 2026-12-09.",
+   "Filer 1's filing states the reason for change as a major contract change, a joint holder increase, and a holding ratio increase of 1% or more, as well as a purpose change. Filer 2's shares are listed as the tender offer acquisition (securities code of filer's metadata: 43240)."
+  ],
+  "stated_purpose": "DENTSU GROUP INC. states it holds the shares as a founder of the issuer and a stable shareholder for management participation. It plans, together with G.K.VIC and under the non-tender agreement and shareholder agreement, to request after settlement of the tender offer that the issuer hold an extraordinary shareholders meeting to approve a share consolidation under Article 180 of the Companies Act and the abolition of the share unit requirement, with both filers voting in favor. The filing states the purpose is to take the issuer private.",
+  "needs_review": false
+ },
+ {
   "doc_id": "S100ZMRE",
   "doc_type": "350",
   "type_label": "Large shareholding report (5% rule)",
@@ -1400,6 +1423,29 @@
    "Ton Finance B.V.'s 3,443,500 shares are pledged to Resona Bank as collateral for debt"
   ],
   "stated_purpose": "Takada International LLC: stabilization of shareholders. Ton Finance B.V.: long-term holding for capital stabilization.",
+  "needs_review": false
+ },
+ {
+  "doc_id": "S100ZMU2",
+  "doc_type": "350",
+  "type_label": "Large shareholding report (5% rule)",
+  "priority": 3,
+  "no_english": true,
+  "submitted": "2026-12-09 17:05",
+  "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZMU2.pdf",
+  "company": "Akuserumaku Kabushiki Kaisha (Axelmark)",
+  "securities_code": "6574",
+  "filer": "Convano Inc.",
+  "event": "large_shareholding",
+  "headline": "Convano reports holding 56,650,000 Axelmark shares, 73.61%, after exercising subscription rights.",
+  "key_facts": [
+   "Holding of 56,650,000 shares, 73.61% of 76,963,200 issued shares; the previous report also stated 73.61%.",
+   "On 2026-12-09 the filer exercised all 116,500 Series 34 subscription rights, acquiring 11,650,000 shares at 31 yen per share.",
+   "The filer acquired 45,000,000 shares on 2026-07-02 under a share subscription agreement dated 2026-05-29.",
+   "Total acquisition funds of 1,267,325,000 yen, all from own funds; no borrowings.",
+   "Report obligation arose on 2026-12-09; the filing is change report No.2 under Article 27-25(1) of the Financial Instruments and Exchange Act."
+  ],
+  "stated_purpose": "The filer holds 45,000,000 shares of the issuer, held since before as parent company, to support the issuer's corporate value enhancement, and plans to reduce its holding ratio within the range that maintains control, to improve the free float ratio and market liquidity. It exercised all Series 34 subscription rights to support the issuer's funding needs, and plans to sell the 11,650,000 shares acquired on the market with consideration of market impact, to recover invested capital and secure sale gains.",
   "needs_review": false
  },
  {
