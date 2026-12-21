@@ -2760,6 +2760,29 @@
   "needs_review": false
  },
  {
+  "doc_id": "S100ZOBZ",
+  "doc_type": "350",
+  "type_label": "Large shareholding report (5% rule)",
+  "priority": 3,
+  "no_english": true,
+  "submitted": "2026-12-21 11:51",
+  "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZOBZ.pdf",
+  "company": "Nintendo Co., Ltd.",
+  "securities_code": "8306",
+  "filer": "Mitsubishi UFJ Financial Group Inc.",
+  "event": "large_shareholding",
+  "headline": "MUFG group joint holders report 5.05% stake in Nintendo as of 2026-12-14.",
+  "key_facts": [
+   "Total shares held by joint holders: 65,006,700 (5.05%)",
+   "Shares in issue: 1,287,260,000",
+   "Obligation date: 2026-12-14; filing date: 2026-12-21",
+   "Four joint holders: MUFG Bank 21,054,500 (1.64%); MUFG Trust Bank 22,337,000 (1.74%); MUFG Asset Management 20,014,100 (1.55%); First Sentier Investors (Hong Kong) 1,601,100 (0.12%)",
+   "MUFG Bank's holding is subject to a retirement benefit trust contract with Nomura Trust & Banking for 21,054,500 shares"
+  ],
+  "stated_purpose": "MUFG Bank: retirement benefit trust; MUFG Trust Bank: pure investment; MUFG Asset Management: Not stated; First Sentier Investors (Hong Kong): pure investment under discretionary investment management contract",
+  "needs_review": false
+ },
+ {
   "doc_id": "S100ZPBG",
   "doc_type": "350",
   "type_label": "Large shareholding report (5% rule)",
@@ -3309,6 +3332,29 @@
    "Total acquisition funds of 16,133,340,000 yen, including 8,136,999,000 yen in borrowings"
   ],
   "stated_purpose": "The filer plans to conduct important proposal actions aimed at acquiring all issued common shares of the issuer (excluding treasury shares) and making the issuer a wholly owned subsidiary of the filer. The filer conducted a tender offer for the issuer's shares with a purchase period from 2026-10-30 to 2026-12-14, which was completed on 2026-12-14, with settlement starting 2026-12-21. As a special controlling shareholder under Article 179(1) of the Companies Act, the filer plans to request that all shareholders (excluding the filer and the issuer) sell all of their issuer shares to the filer.",
+  "needs_review": false
+ },
+ {
+  "doc_id": "S100ZPHA",
+  "doc_type": "350",
+  "type_label": "Large shareholding report (5% rule)",
+  "priority": 3,
+  "no_english": true,
+  "submitted": "2026-12-21 14:41",
+  "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZPHA.pdf",
+  "company": "Broad Media Co., Ltd.",
+  "securities_code": "4347",
+  "filer": "NSSK-EPSILON1 Co., Ltd.",
+  "event": "large_shareholding",
+  "headline": "NSSK-EPSILON1 reports 86.04% holding in Broad Media after tender offer settlement dated 2026-12-21.",
+  "key_facts": [
+   "Holding of 6,453,336 shares out of 7,500,000 issued shares, a ratio of 86.04%, unchanged from the prior report",
+   "Report triggered by a share pledge agreement dated 2026-12-15 with Sumitomo Mitsui Banking Corporation and Mizuho Bank",
+   "Tender offer period 2026-10-30 to 2026-12-14; succeeded on 2026-12-14 with settlement starting 2026-12-21",
+   "Off-market acquisition of 6,453,336 shares on 2026-12-14 at 2,500 yen per share",
+   "Total acquisition funds of 16,133,340,000 yen, including 7,996,341,000 yen of own funds and 8,136,999,000 yen of borrowings"
+  ],
+  "stated_purpose": "The filer plans to acquire all issuer shares other than treasury shares to make the issuer its wholly owned subsidiary. As a special controlling shareholder under Companies Act Article 179(1), it intends to demand that all other shareholders (excluding the filer and the issuer) sell all their issuer shares to it.",
   "needs_review": false
  },
  {
