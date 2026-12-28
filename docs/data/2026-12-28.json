@@ -2114,6 +2114,29 @@
   "needs_review": false
  },
  {
+  "doc_id": "S100ZQN2",
+  "doc_type": "350",
+  "type_label": "Large shareholding report (5% rule)",
+  "priority": 3,
+  "no_english": true,
+  "submitted": "2026-12-28 15:39",
+  "source_url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZQN2.pdf",
+  "company": "Kabushiki Kaisha Tokyo Seimitsu",
+  "securities_code": "7729",
+  "filer": "ValueAct Capital Management, L.P.",
+  "event": "large_shareholding",
+  "headline": "ValueAct Capital Management reports 7.58% stake in Tokyo Seimitsu as of 2026-12-22.",
+  "key_facts": [
+   "Five joint holders; combined holding 3,206,675 shares, 7.58% of 42,285,781 issued shares",
+   "ValueAct Japan Master Fund, L.P. holds 1,810,774 shares (4.28%)",
+   "Reporting obligation arose 2026-12-22; report submitted 2026-12-28 to Kanto Finance Bureau Director",
+   "Total acquisition funds stated as 49,056,674,000 yen",
+   "Filer 1 disclosed purchases on 2026-12-21 (1,215,901 shares, 2.88%) and 2026-12-22 (1,554,874 shares, 3.68%) in the last 60 days"
+  ],
+  "stated_purpose": "The filer states it holds the issuer's common shares for investment purposes and may make proposals on matters including disposals or acquisitions of material assets, director appointments, capital policy changes and changes of control, and may acquire or sell shares or enter hedging transactions. The filer states it has not considered a formal proposal to the issuer at this time. The filing text is cut off in the holder 4 purpose section.",
+  "needs_review": false
+ },
+ {
   "doc_id": "S100ZR2O",
   "doc_type": "350",
   "type_label": "Large shareholding report (5% rule)",
